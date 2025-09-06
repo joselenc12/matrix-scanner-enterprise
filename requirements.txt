@@ -1,0 +1,23 @@
+# Matrix Scanner Enterprise - Requirements
+# Desarrollado por JoseL Enc. JoseTusabe
+# Email: dev@soloylibre.com
+
+# Core dependencies
+Pillow>=10.0.0          # Advanced image processing and previews
+psutil>=5.9.0           # System and process monitoring
+tqdm>=4.65.0            # Progress bars and monitoring
+
+# Optional dependencies for enhanced functionality
+matplotlib>=3.7.0       # Statistical charts and visualizations (optional)
+numpy>=1.24.0           # High-performance numerical computations (optional)
+pandas>=2.0.0           # Data analysis and manipulation (optional)
+opencv-python>=4.8.0    # Video preview and frame extraction (optional)
+
+# Development dependencies (optional)
+pytest>=7.0.0           # Testing framework
+black>=23.0.0           # Code formatting
+flake8>=6.0.0           # Code linting
+
+# Note: tkinter is included with Python standard library
+# Note: sqlite3 is included with Python standard library
+# Note: threading, queue, json, csv, pathlib are included with Python standard library
